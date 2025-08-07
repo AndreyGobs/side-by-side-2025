@@ -1,0 +1,4 @@
+ID,incident_ID,author,content
+c1d0c1b1-aaa1-4a1e-9b1f-1c1c1c1c1c01,3b23bb4b-4ac7-4a24-ac02-aa10cabd842c,john.doe@sap.com,"We are analyzing the inverter issue."
+c1d0c1b1-aaa1-4a1e-9b1f-1c1c1c1c1c02,3a4ede72-244a-4f5f-8efa-b17e032d01ee,jane.smith@sap.com,"No current detected. Might be a fuse."
+c1d0c1b1-aaa1-4a1e-9b1f-1c1c1c1c1c03,3ccf474c-3881-44b7-99fb-59a2a4668418,admin@sap.com,"Inverter sound reported to R&D."

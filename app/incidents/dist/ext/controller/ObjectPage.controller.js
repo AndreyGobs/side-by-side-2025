@@ -1,0 +1,2 @@
+sap.ui.define(["sap/ui/core/mvc/ControllerExtension"],function(e){"use strict";return e.extend("ns.incidents.ext.controller.ObjectPage",{override:{onInit:function(){var e=this.base.getExtensionAPI().getModel()}}})});
+//# sourceMappingURL=ObjectPage.controller.js.map

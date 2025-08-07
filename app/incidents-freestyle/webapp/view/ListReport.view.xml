@@ -1,0 +1,66 @@
+<mvc:View controllerName="ns.fs.incidentsfreestyle.controller.ListReport"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:fb="sap.ui.comp.filterbar">
+    <f:DynamicPage id="dynamicPageId" headerExpanded="true">
+
+        <f:title>
+        <f:DynamicPageTitle>
+            <f:heading>
+            <Title text="Incidents" level="H1" />
+            </f:heading>
+        </f:DynamicPageTitle>
+        </f:title>
+
+    <f:header>
+    <f:DynamicPageHeader>
+    <fb:FilterBar id="filterBar" showGoOnFB="false" useToolbar="false" filterBarExpanded="true">
+        <fb:filterGroupItems>
+
+          <!-- Filter by Title -->
+          <fb:FilterGroupItem visibleInFilterBar="true" groupName="_BASIC" name="title" label="Title">
+          <fb:control>
+            <Input id="filterTitle" />
+            </fb:control>
+          </fb:FilterGroupItem>
+
+          <!-- Filter by Customer -->
+          <fb:FilterGroupItem visibleInFilterBar="true" groupName="_BASIC" name="customer" label="Customer">
+          <fb:control>
+            <Input id="filterCustomer" />
+            </fb:control>
+          </fb:FilterGroupItem>
+
+        </fb:filterGroupItems>
+      </fb:FilterBar>
+      </f:DynamicPageHeader>
+    </f:header>
+    <f:content>
+    <Table id="incidentsTable"
+             growing="true"
+             growingScrollToLoad="true"
+             items="{path: '/ListOfIncidents'}">
+
+        <columns>
+          <Column>
+            <Text text="Title" />
+          </Column>
+          <Column>
+            <Text text="Customer" />
+          </Column>
+        </columns>
+
+        <items>
+          <ColumnListItem type="Inactive">
+            <cells>
+              <Text text="{title}" />
+              <Text text="{customer/name}" />
+            </cells>
+          </ColumnListItem>
+        </items>
+
+      </Table>
+            </f:content>
+    </f:DynamicPage>
+</mvc:View>

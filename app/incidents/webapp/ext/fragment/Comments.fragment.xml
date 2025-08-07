@@ -1,0 +1,11 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns="sap.m">
+	<List id="commentsList"
+                      items="{comments}"
+                      noDataText="No comments found">
+                    <FeedListItem
+						id="idFeedListItem"
+                        text="{content}"
+                        sender="{author}"
+                        timestamp="{createdAt}" />
+                </List>
+</core:FragmentDefinition>

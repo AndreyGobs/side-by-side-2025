@@ -1,0 +1,17 @@
+### call createItem action
+POST http://localhost:4004/odata/v4/processor/createItem
+Content-Type: application/json
+
+{
+  "title": "test",
+  "descr": "test description",
+  "quantity": 99
+}
+### call getItemsByQuantity function
+GET http://localhost:4004/odata/v4/processor/getItemsByQuantity(quantity=25)
+### Get Orders from Northwind
+GET http://localhost:4004/odata/v4/processor/getOrders
+Authorization: Basic aW5jaWRlbnQuc3VwcG9ydEB0ZXN0ZXIuc2FwLmNvbTppbml0aWFs`
+Content-Type: application/json
+
+{}
